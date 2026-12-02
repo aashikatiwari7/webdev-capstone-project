@@ -1,0 +1,132 @@
+*{ box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222222;
+  line-height: 1.6;
+  background: #fafafa;
+}
+
+img { max-width: 100%; display: block; }
+a { color: #e63946; }
+section { padding: 2.5rem 5%; }
+h2 { text-align: center; margin-bottom: 1.5rem; }
+
+.aashika-skip { display: block; padding: 0.5rem 5%; background: #ffffff; }
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 1rem 5%;
+  background: #ffffff;
+  border-bottom: 2px solid #ffe3e0;
+}
+.aashika { color: #e63946; }
+nav ul { display: flex; flex-wrap: wrap; gap: 1.5rem; list-style: none; }
+nav a { text-decoration: none; color: #222222; }
+
+.aashika-btn {
+  display: inline-block;
+  background: #e63946;
+  color: #ffffff;
+  padding: 0.7rem 1.5rem;
+  border: none;
+  border-radius: 2rem;
+  text-decoration: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+.aashika-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  background: #ffe3e0;
+}
+.aashika-intro { flex: 1; min-width: 250px; }
+.aashika-intro h2 { text-align: left; font-size: 2.2rem; }
+.aashika-intro p { margin: 1rem 0; }
+
+.aashika-category-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  list-style: none;
+}
+.aashika-category-list li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  background: #ffffff;
+  padding: 1rem 1.5rem;
+  border: 1px solid #dddddd;
+  border-radius: 0.8rem;
+}
+
+.aashika-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.5rem;
+}
+.aashika-card {
+  background: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 1rem;
+  padding-bottom: 1rem;
+}
+.aashika-card img { border-radius: 1rem 1rem 0 0; }
+.aashika-card h3 { padding: 0.3rem 1rem 0; }
+.aashika-card p { padding: 0.3rem 1rem 0; }
+.aashika-rating { color: #e0a000; font-weight: bold; }
+
+.aashika-offers { background: #ffe3e0; }
+.aashika-offers ul { max-width: 600px; margin: auto; list-style: none; }
+.aashika-offers li {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: #ffffff;
+  padding: 1rem;
+  margin-bottom: 0.8rem;
+  border-radius: 0.6rem;
+  border-left: 5px solid #e63946;
+}
+
+form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+input {
+  padding: 0.7rem;
+  border: 1px solid #cccccc;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+}
+textarea {
+  padding: 0.7rem;
+  border: 1px solid #cccccc;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+}
+form .aashika-btn { align-self: flex-start; }
+
+footer {
+  background: #222222;
+  color: #ffffff;
+  text-align: center;
+  padding: 1.5rem 5%;
+}
+footer a { color: #ffb3b9; }
+
+.aashika-category-list img { width: 60px; }
+.aashika-offers li img { width: 50px; }
+.aashika-contact { width: 70px; margin: 0 auto 1rem; }
